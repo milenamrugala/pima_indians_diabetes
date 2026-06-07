@@ -95,17 +95,17 @@ binary_columns = [
 
 scaled_df = df[binary_columns]
 
-# Zamiana True/ False na X i pole puste
+# Zamiana True/ False na X i pole puste (konieczny format dla programu Lattice Miner)
 lattice_df = scaled_df.replace({True: "X", False: ""})
 print(lattice_df.head(10))
 
-# Dodanie nazw obiektów
+# Dodanie nazw obiektów (pacjentek)
 lattice_df.index = [f"P{i + 1}" for i in range(len(lattice_df))]
 
 # Zapisanie do pliku CSV dla Lattice Miner
 lattice_df.to_csv("scaled_diabetes_context.csv", sep=';')
 
-
+# Przekształcenie pliku CSV do formatu SLF (konieczny format dla programu Lattice Miner)
 def save_slf(df_binary, filename):
     objects = [f"P{i + 1}" for i in range(len(df_binary))]
     attributes = list(df_binary.columns)
@@ -131,5 +131,12 @@ def save_slf(df_binary, filename):
 
 save_slf(scaled_df, "scaled_diabetes_context.slf")
 
+# Lista 10 obiektów (pacjentek) do wygenerowania czytelnego grafu
 small_df = scaled_df.head(10)
 save_slf(small_df, "small_diabetes_context.slf")
+
+small_df_2 = scaled_df.iloc[10:20]
+save_slf(small_df_2, "small_2_diabetes_context.slf")
+
+medium_df = scaled_df.head(100)
+save_slf(medium_df, "medium_diabetes_context.slf")
