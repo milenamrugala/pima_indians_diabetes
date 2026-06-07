@@ -1,0 +1,46 @@
+[Lattice]
+10
+20
+[Objects]
+P1
+P2
+P3
+P4
+P5
+P6
+P7
+P8
+P9
+P10
+[Attributes]
+Pregnancies_low
+Pregnancies_high
+Glucose_low
+Glucose_normal
+Glucose_high
+BloodPressure_low
+BloodPressure_normal
+BloodPressure_high
+SkinThickness_low
+SkinThickness_high
+Insulin_low
+Insulin_high
+BMI_normal
+BMI_overweight
+BMI_obese
+Age_young
+Age_middle
+Age_old
+Outcome_positive
+Outcome_negative
+[relation]
+0 1 0 0 1 1 0 0 0 1 0 1 0 0 1 0 1 0 1 0
+1 0 0 1 0 1 0 0 0 1 0 1 0 1 0 0 1 0 0 1
+0 1 0 0 1 1 0 0 0 1 0 1 1 0 0 0 1 0 1 0
+1 0 0 1 0 1 0 0 0 1 1 0 0 1 0 1 0 0 0 1
+1 0 0 1 0 1 0 0 0 1 0 1 0 0 1 0 1 0 1 0
+0 1 0 1 0 1 0 0 0 1 0 1 0 1 0 0 1 0 0 1
+0 0 0 1 0 1 0 0 0 1 1 0 0 0 1 1 0 0 1 0
+0 1 0 1 0 1 0 0 0 1 0 1 0 0 1 1 0 0 0 1
+1 0 0 0 1 1 0 0 0 1 0 1 0 0 1 0 0 1 1 0
+0 1 0 1 0 0 1 0 0 1 0 1 0 0 1 0 0 1 1 0
